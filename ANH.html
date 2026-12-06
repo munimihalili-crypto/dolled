@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dolled Blush</title>
+    <link rel="stylesheet" href="ANH1.css">
+</head>
+
+<body>
+
+<header class="nav">
+    <a href="#about">about</a>
+    <a href="#collection">collection</a>
+    <a href="#product">product</a>
+    <img id="logo" alt="Dolled">
+    <a href="#faqs">FAQs</a>
+    <a href="#guide">Shade Guide</a>
+    <a href="#lookbook">Lookbook</a>
+</header>
+
+
+<section id="home" class="hero">
+    <div class="hero-text">
+        <img id="heroText" alt="Get Dolled Up">
+        <br>
+        <a class="button" href="#collection">Get Blushed</a>
+    </div>
+</section>
+
+
+<section id="about" class="sec">
+    <h2 class="title">ABOUT US</h2>
+    <div class="card">
+        <h3>A Little About Us</h3>
+        <p>We created DOLLED to make your everyday makeup routine more fun, cute, and convenient.
+           Our keychain blush combines a playful flower design with an easy-to-carry blush
+           that you can take wherever you go.</p>
+    </div>
+</section>
+
+
+<section id="how" class="sec alt">
+    <h2 class="title">How It Works</h2>
+    <div class="steps">
+        <div class="step">
+            <img id="step1" alt="Step 1">
+            <p>Pick your favorite shade of Dolled</p>
+        </div>
+        <div class="step">
+            <img id="step2" alt="Step 2">
+            <p>Open the flower blush</p>
+        </div>
+        <div class="step">
+            <img id="step3" alt="Step 3">
+            <p>Apply &amp; Glow</p>
+        </div>
+    </div>
+</section>
+
+
+<section id="collection" class="sec">
+    <h2 class="title">The Collection</h2>
+
+    <p class="label">Pick your depth</p>
+    <div id="depths" class="filters">
+        <button data-depth="All" class="active">All</button>
+        <button data-depth="Fair">Fair</button>
+        <button data-depth="Light">Light</button>
+        <button data-depth="Medium">Medium</button>
+        <button data-depth="Tan">Tan</button>
+        <button data-depth="Deep">Deep</button>
+        <button data-depth="Rich">Rich</button>
+    </div>
+
+    <p class="label">Pick your tone</p>
+    <div id="tones" class="filters">
+        <button data-tone="All" class="active">All</button>
+        <button data-tone="Cool">Cool</button>
+        <button data-tone="Neutral">Neutral</button>
+        <button data-tone="Warm">Warm</button>
+    </div>
+
+   
+    <div id="product-list"></div>
+</section>
+
+
+<section id="product" class="sec alt">
+    <h2 class="title">The Keychain Blush</h2>
+    <div class="feature">
+        <img id="featured" alt="Keychain blush">
+        <div class="card">
+            <h3>Blush on the go</h3>
+            <p>A flower-shaped blush that clips to your keys or bag.
+               Small, cute, and always within reach.</p>
+        </div>
+    </div>
+</section>
+
+
+<section id="faqs" class="sec">
+    <h2 class="title">FAQs</h2>
+    <div class="card">
+        <details>
+            <summary>How do I pick my shade?</summary>
+            <p>Check the Shade Guide below to find your depth and tone.</p>
+        </details>
+        <details>
+            <summary>How do I open the blush?</summary>
+            <p>Twist the flower gently and it opens up.</p>
+        </details>
+        <details>
+            <summary>Can I attach it to my bag?</summary>
+            <p>Yes! It comes with a keychain clip.</p>
+        </details>
+    </div>
+</section>
+
+
+<section id="guide" class="sec alt">
+    <h2 class="title">Shade Guide</h2>
+    <div class="card">
+        <h3>Depth</h3>
+        <p>Fair, Light, Medium, Tan, Deep, Rich: how light or dark your skin is.</p>
+        <h3>Tone</h3>
+        <p><b>Cool</b> = pink or blue undertone.
+           <b>Neutral</b> = a mix of both.
+           <b>Warm</b> = yellow or golden undertone.</p>
+    </div>
+</section>
+
+
+<section id="lookbook" class="sec">
+    <h2 class="title">Lookbook</h2>
+    <!-- photos are added here by script.js -->
+    <div id="lookbook-list"></div>
+</section>
+
+<footer class="footer">
+    <p>&copy; Dolled Blush</p>
+</footer>
+
+
+<script src="ANH2.js"></script>
+<script src="anh3.js"></script>
+
+</body>
+</html>
